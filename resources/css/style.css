@@ -1,0 +1,29 @@
+body {
+    background-color: palegoldenrod;
+    font-family: 'Courier New', Courier, monospace;
+}
+.icon-link {
+    color: inherit;
+    text-decoration: none;
+}
+
+.icon-link:hover {
+    opacity: 0.7;
+}
+
+.my-button {
+    background-color: darkgreen; /* Button background */
+    color: white;            /* Text color */
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;         /* Pointer on hover */
+}
+
+.my-button:hover {
+    background-color: lime; /* Hover effect */
+}
+
+footer {
+    color: white;
+}
